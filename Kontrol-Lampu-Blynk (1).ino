@@ -28,9 +28,9 @@
 
 char auth[] = BLYNK_AUTH_TOKEN;
 
-char ssid[] = "piraa";   // Enter your WIFI name
+char ssid[] = "hajer";   // Enter your WIFI name
 
-char pass[] = "seribulimaribu";        // Enter your WIFI password
+char pass[] = "anakmamarina";        // Enter your WIFI password
 
 
 
@@ -58,4 +58,3 @@ void loop() {
 
   Blynk.run();
 
-}
